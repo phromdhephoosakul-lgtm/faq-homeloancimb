@@ -171,7 +171,7 @@
       <div class="item" data-id="1">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>คุณสมบัติสำหรับผู้สมัครขอสินเชื่อมีอะไรบ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ol>
@@ -209,13 +209,13 @@
        <div class="item" data-id="2">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ลูกค้าต้องเตรียมเอกสารอะไรในการสมัครบ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
-            <li><a href="https://drive.google.com/file/d/1P-zwpi-gMoCGNXyqHGsPc2yyP9zkFt_q/view?usp=sharing" id="homeloan4u" target="_blank">กู้ซื้อบ้าน Homeloan4U</a></li>
-            <li><a href="https://drive.google.com/file/d/1U6Vh3GKEeiIGA2E-KTJpOZtTnaApVB2V/view?usp=sharing" id="Refinance" target="_blank">รีไฟแนนซ์ Refinance</a></li>
-            <li><a href="https://drive.google.com/file/d/1hv78yCPzx8U4g3mnXAtrpn-GoCzniZWE/view?usp=sharing" id="home4cash" target="_blank">บ้านแลกเงิน Home4Cash</a></li>
+            <li><a href="https://drive.google.com/file/d/1P-zwpi-gMoCGNXyqHGsPc2yyP9zkFt_q/view?usp=sharing" id="homeloan4u" target="_blank" rel="noopener noreferrer">กู้ซื้อบ้าน Homeloan4U</a></li>
+            <li><a href="https://drive.google.com/file/d/1U6Vh3GKEeiIGA2E-KTJpOZtTnaApVB2V/view?usp=sharing" id="Refinance" target="_blank" rel="noopener noreferrer">รีไฟแนนซ์ Refinance</a></li>
+            <li><a href="https://drive.google.com/file/d/1hv78yCPzx8U4g3mnXAtrpn-GoCzniZWE/view?usp=sharing" id="home4cash" target="_blank" rel="noopener noreferrer">บ้านแลกเงิน Home4Cash</a></li>
           </ul>
           <p><Strong>หมายเหตุ : </strong>ผู้กู้ทุกท่านต้องนำบัตรประชาชนตัวจริงมาแสดงตนต่อหน้าเจ้าหน้าที่ธนาคาร หรือพนักงานรับเอกสาร (Messenger) เพื่อพิสูจน์ตัวตน ทั้งนี้ ธนาคารขอสงวนสิทธิ์ไม่รับพิจารณาคำขอสินเชื่อจากลูกค้าที่ไม่ได้รับการยืนยันตัวตน (KYC) ในทุกกรณี</p>
         </div>
@@ -224,7 +224,7 @@
       <div class="item" data-id="3">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>สามารถกู้ร่วมได้กี่คน และใครสามารถกู้ร่วมได้บ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <p>สามารถมีผู้กู้ร่วมได้สูงสุด 3 คน (รวมผู้กู้หลักเป็น 4 คน) โดยผู้กู้ร่วมต้องมีความสัมพันธ์ทางสายเลือดหรือเครือญาติกับผู้กู้หลัก และสามารถตรวจสอบความสัมพันธ์ได้<br>เช่น คู่สมรส พี่น้อง หรือบิดามารดากู้ร่วมกับบุตร เป็นต้น</p>
@@ -234,7 +234,7 @@
       <div class="item" data-id="4">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>วงเงินกู้ขั้นต่ำและวงเงินกู้สูงสุดของสินเชื่อแต่ละประเภท ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -249,7 +249,7 @@
       <div class="item" data-id="5">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ระยะเวลาการกู้ยืมสูงสุดเป็นเท่าไหร่ ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -262,7 +262,7 @@
       <div class="item" data-id="6">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ประเภทของการผ่อนชำระของธนาคารเป็นประเภทใด ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <p>ผ่อนชำระทุกเดือน คำนวณดอกเบี้ยเป็นรายวัน แบบลดต้นลดดอก ตามยอดภาระหนี้คงเหลือของลูกค้า และมี 2 รูปแบบในการผ่อนชำระ ดังนี้</p>
@@ -276,17 +276,17 @@
       <div class="item" data-id="7">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ลูกค้าสามารถ "โปะ" ชำระค่างวดมากกว่าหรือจ่ายเพิ่มที่ธนาคารกำหนดได้หรือไม่ ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
-          <p>สามารถชำระค่างวดเกินหรือจ่ายเพิ่ม (โปะ) เท่าไหร่ก็ได้ตลอดเวลาตั้งแต่งวดแรก แต่ห้ามชำระค่างวดน้อยกว่าขั้นต่ำที่ธนาคารกำหนด ข้อควรระวัง การชำระค่างวดเกินเป็นจำนวนมาก อาจทำให้บัญชีปิดและต้องไถ่ถอนหลักประกันก่อนครบกำหนด ซึ่งอาจมีค่าธรรมเนียมและค่าใช้จ่ายตามเงื่อนไขในสัญญา สามารถศึกษารายละเอียดวิธี "โปะ" ค่างวดของธนาคาร ได้ที่ <a href="https://drive.google.com/file/d/1E5twW6sV_IVmuKe_j9IgFe1FcVUEqeJv/view?usp=sharing" id="form-explain" target="_blank">คำอธิบายการสรุปบัญชีเพื่อเรียกเก็บค่างวดรายเดือน</a></p>
+          <p>สามารถชำระค่างวดเกินหรือจ่ายเพิ่ม (โปะ) เท่าไหร่ก็ได้ตลอดเวลาตั้งแต่งวดแรก แต่ห้ามชำระค่างวดน้อยกว่าขั้นต่ำที่ธนาคารกำหนด ข้อควรระวัง การชำระค่างวดเกินเป็นจำนวนมาก อาจทำให้บัญชีปิดและต้องไถ่ถอนหลักประกันก่อนครบกำหนด ซึ่งอาจมีค่าธรรมเนียมและค่าใช้จ่ายตามเงื่อนไขในสัญญา สามารถศึกษารายละเอียดวิธี "โปะ" ค่างวดของธนาคาร ได้ที่ <a href="https://drive.google.com/file/d/1E5twW6sV_IVmuKe_j9IgFe1FcVUEqeJv/view?usp=sharing" id="form-explain" target="_blank" rel="noopener noreferrer">คำอธิบายการสรุปบัญชีเพื่อเรียกเก็บค่างวดรายเดือน</a></p>
         </div>
       </div>
 
       <div class="item" data-id="8">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ธนาคารใช้วิธีคำนวณดอกเบี้ยปกติและดอกเบี้ยผิดนัดแบบใด ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -300,7 +300,7 @@
       <div class="item" data-id="9">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>อัตราดอกเบี้ยคงที่และอัตราดอกเบี้ยลอยตัวต่างกันอย่างไร ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -314,7 +314,7 @@
       <div class="item" data-id="10">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ค่าธรรมเนียมและค่าใช้จ่ายในการสมัครขอสินเชื่อมีอะไรบ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <p><strong>ค่าใช้จ่ายสำหรับธนาคาร</strong></p>
@@ -342,7 +342,7 @@
       <div class="item" data-id="11">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ประกันภัยประเภทที่ลูกค้าจำเป็นต้องทำและที่สามารถเลือกทำได้มีอะไรบ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -355,7 +355,7 @@
       <div class="item" data-id="12">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ผลที่เกิดหากลูกค้ามีการผิดนัดชำระหนี้มีอะไรบ้าง ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
@@ -370,7 +370,7 @@
       <div class="item" data-id="13">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>ช่องทางติดต่อขอรับบริการหลังการขาย ?</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <p><strong style="color:var(--accent)">CIMB THAI Care Center</strong> ที่หมายเลข <strong style="color:var(--accent)">02-626-7777</strong></p>
@@ -387,18 +387,18 @@
       <div class="item" data-id="14">
         <div class="question" tabindex="0" role="button" aria-expanded="false">
           <h3>แบบฟอร์มและเอกสารที่เกี่ยวข้อง Download Center</h3>
-          <div class="chev" aria-hidden="true">›</div>
+          <div class="chev" aria-hidden="true"></div>
         </div>
         <div class="answer" aria-hidden="true">
           <ul>
-            <li><a href="https://drive.google.com/file/d/1xetkIlkdUDQtkYt1M9gfdwIthCxpHtzS/view?usp=sharing_blank" id="form-loan" target="_blank">คำขอใช้บริการสินเชื่อประเภทมีหลักประกัน</a></li>
-            <li><a href="https://drive.google.com/file/d/16YAMQYsgEiREBFQOSI9s5q6Cs_OYD0fC/view?usp=sharing_blank" id="form-pdpa" target="_blank">หนังสือให้ความยินยอม PDPA Consents</a></li>
-            <li><a href="https://drive.google.com/file/d/1ctjuBQ2EMu_SkWXthoS_M3XZViwu4Esy/view?usp=sharing_blank" id="form-ncb" target="_blank">หนังสือให้ความยินยอม NCB</a></li>
-            <li><a href="https://drive.google.com/file/d/1K6kGS4hJZeNps8Ieyh4AEeKQmYBvjedc/view?usp=sharing_blank" id="form-insurance" target="_blank">แบบสอบถามความต้องการซื้อประกันชีวิตคุ้มครองสินเชื่อบ้าน</a></li>
-            <li><a href="https://drive.google.com/file/d/18HL1PpORB1RnGvF3FyxMV5P8hZQ0n-0U/view?usp=sharing_blank" id="form-guide" target="_blank">คำแนะนำในการกรอกใบคำขอและลงชื่อ</a></li>
-            <li><a href="https://drive.google.com/file/d/1ttUvl179uNtstflzSI-25o4sEFR4pZw3/view?usp=sharing_blank" id="form-close" target="_blank">แบบฟอร์มยกเลิกวงเงินสินเชื่อ ชำระหนี้ปิดบัญชี และไถ่ถอนหลักประกัน</a></li>
-            <li><a href="https://drive.google.com/file/d/1K8JK27M_yuYpTMRIQtwOrlj4sQe5NiAR/view?usp=sharing_blank" id="Sales sheet HL" target="_blank">Sales Sheet Homeloan ตารางการเปิดเผยข้อมูลผลิตภัณฑ์สินเชื่อบ้าน</a></li>
-            <li><a href="https://drive.google.com/file/d/1OlgplTDN4sj0Lr_hrpE9NCvN_vREQflx/view?usp=sharing_blank" id="Sales Sheet MP" target="_blank">Sales sheet Mortgagepower ตารางการเปิดเผยข้อมูลผลิตภัณฑ์สินเชื่ออเนกประสงค์</a></li>
+            <li><a href="https://drive.google.com/file/d/1xetkIlkdUDQtkYt1M9gfdwIthCxpHtzS/view?usp=sharing_blank" id="form-loan" target="_blank" rel="noopener noreferrer">คำขอใช้บริการสินเชื่อประเภทมีหลักประกัน</a></li>
+            <li><a href="https://drive.google.com/file/d/16YAMQYsgEiREBFQOSI9s5q6Cs_OYD0fC/view?usp=sharing_blank" id="form-pdpa" target="_blank" rel="noopener noreferrer">หนังสือให้ความยินยอม PDPA Consents</a></li>
+            <li><a href="https://drive.google.com/file/d/1ctjuBQ2EMu_SkWXthoS_M3XZViwu4Esy/view?usp=sharing_blank" id="form-ncb" target="_blank" rel="noopener noreferrer">หนังสือให้ความยินยอม NCB</a></li>
+            <li><a href="https://drive.google.com/file/d/1K6kGS4hJZeNps8Ieyh4AEeKQmYBvjedc/view?usp=sharing_blank" id="form-insurance" target="_blank" rel="noopener noreferrer">แบบสอบถามความต้องการซื้อประกันชีวิตคุ้มครองสินเชื่อบ้าน</a></li>
+            <li><a href="https://drive.google.com/file/d/18HL1PpORB1RnGvF3FyxMV5P8hZQ0n-0U/view?usp=sharing_blank" id="form-guide" target="_blank" rel="noopener noreferrer">คำแนะนำในการกรอกใบคำขอและลงชื่อ</a></li>
+            <li><a href="https://drive.google.com/file/d/1ttUvl179uNtstflzSI-25o4sEFR4pZw3/view?usp=sharing_blank" id="form-close" target="_blank" rel="noopener noreferrer">แบบฟอร์มยกเลิกวงเงินสินเชื่อ ชำระหนี้ปิดบัญชี และไถ่ถอนหลักประกัน</a></li>
+            <li><a href="https://drive.google.com/file/d/1K8JK27M_yuYpTMRIQtwOrlj4sQe5NiAR/view?usp=sharing_blank" id="Sales sheet HL" target="_blank" rel="noopener noreferrer">Sales Sheet Homeloan ตารางการเปิดเผยข้อมูลผลิตภัณฑ์สินเชื่อบ้าน</a></li>
+            <li><a href="https://drive.google.com/file/d/1OlgplTDN4sj0Lr_hrpE9NCvN_vREQflx/view?usp=sharing_blank" id="Sales Sheet MP" target="_blank" rel="noopener noreferrer">Sales sheet Mortgagepower ตารางการเปิดเผยข้อมูลผลิตภัณฑ์สินเชื่ออเนกประสงค์</a></li>
           </ul>
         </div>
       </div>
